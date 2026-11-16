@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cephable": {
+      "type": "http",
+      "url": "https://services.cephable.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CEPHABLE_HANDOFF_KEY}"
+      },
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

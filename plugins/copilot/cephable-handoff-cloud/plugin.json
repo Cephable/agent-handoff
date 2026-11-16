@@ -1,0 +1,17 @@
+{
+  "name": "cephable-handoff-cloud",
+  "description": "Hand work to the Cephable agent on your computer from an agent that runs in the cloud, through Cephable's relay. The files stay on your computer and only the answer comes back.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cephable"
+  },
+  "homepage": "https://developers.cephable.com/docs/agent-handoff",
+  "repository": "https://github.com/Cephable/agent-handoff",
+  "keywords": [
+    "cephable",
+    "local-ai",
+    "privacy",
+    "delegation",
+    "mcp"
+  ]
+}

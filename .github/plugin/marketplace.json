@@ -1,0 +1,21 @@
+{
+  "name": "cephable",
+  "owner": {
+    "name": "Cephable"
+  },
+  "metadata": {
+    "description": "Hand work from your coding agent to the Cephable agent on your own computer."
+  },
+  "plugins": [
+    {
+      "name": "cephable-handoff",
+      "source": "./plugins/copilot/cephable-handoff",
+      "description": "Hand private or bulk work to the Cephable agent on this computer. It runs on a local model, so the files stay here and only the answer comes back."
+    },
+    {
+      "name": "cephable-handoff-cloud",
+      "source": "./plugins/copilot/cephable-handoff-cloud",
+      "description": "Hand work to the Cephable agent on your computer from an agent that runs in the cloud, through Cephable's relay. The files stay on your computer and only the answer comes back."
+    }
+  ]
+}

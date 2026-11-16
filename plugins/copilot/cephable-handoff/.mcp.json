@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cephable": {
+      "type": "http",
+      "url": "http://127.0.0.1:4317/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CEPHABLE_HANDOFF_KEY}"
+      },
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

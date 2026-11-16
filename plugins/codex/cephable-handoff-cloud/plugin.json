@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cephable-handoff-cloud",
+  "version": "1.0.0",
+  "description": "Hand work to the Cephable agent on your computer from an agent that runs in the cloud, through Cephable's relay. The files stay on your computer and only the answer comes back.",
+  "author": {
+    "name": "Cephable"
+  },
+  "homepage": "https://developers.cephable.com/docs/agent-handoff",
+  "repository": "https://github.com/Cephable/agent-handoff",
+  "keywords": [
+    "cephable",
+    "local-ai",
+    "privacy",
+    "delegation",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cephable hand-off (cloud agents)",
+        "shortDescription": "Hand work to the Cephable agent on your computer from an agent that runs in the cloud, through Cephable's relay. The files stay on your computer and only the answer comes back.",
+        "developerName": "Cephable",
+        "category": "Productivity",
+        "websiteURL": "https://developers.cephable.com/docs/agent-handoff",
+        "defaultPrompt": [
+          "Have Cephable count the rows in data/customers.csv that have no email.",
+          "Ask Cephable for the three most frequent errors in logs/app.log."
+        ]
+      }
+    }
+  }
+}

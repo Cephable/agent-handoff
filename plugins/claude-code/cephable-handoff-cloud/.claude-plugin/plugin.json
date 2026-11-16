@@ -1,0 +1,46 @@
+{
+  "name": "cephable-handoff-cloud",
+  "displayName": "Cephable hand-off (cloud agents)",
+  "version": "1.0.0",
+  "description": "Hand work to the Cephable agent on your computer from an agent that runs in the cloud, through Cephable's relay. The files stay on your computer and only the answer comes back.",
+  "author": {
+    "name": "Cephable",
+    "url": "https://cephable.com"
+  },
+  "homepage": "https://developers.cephable.com/docs/agent-handoff",
+  "repository": "https://github.com/Cephable/agent-handoff",
+  "keywords": [
+    "cephable",
+    "local-ai",
+    "privacy",
+    "delegation",
+    "mcp"
+  ],
+  "documentationUrl": "https://developers.cephable.com/docs/agent-handoff",
+  "privacyPolicyUrl": "https://cephable.com/privacy-policy",
+  "termsOfServiceUrl": "https://cephable.com/terms-of-use",
+  "userConfig": {
+    "handoff_key": {
+      "type": "string",
+      "title": "Hand-off key",
+      "description": "The key Cephable showed when you added this connection in Extensions > Agent hand-off.",
+      "required": true,
+      "sensitive": true
+    },
+    "address": {
+      "type": "string",
+      "title": "Cephable address",
+      "description": "Change this only if Cephable shows a different address for the connection.",
+      "default": "https://services.cephable.com/api/mcp"
+    }
+  },
+  "mcpServers": {
+    "cephable": {
+      "type": "http",
+      "url": "${user_config.address}",
+      "headers": {
+        "Authorization": "Bearer ${user_config.handoff_key}"
+      }
+    }
+  }
+}

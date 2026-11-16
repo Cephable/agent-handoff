@@ -1,0 +1,14 @@
+---
+description: When and how to hand work to the Cephable agent on the user's computer
+alwaysApply: true
+---
+
+## Handing work to Cephable
+
+Cephable runs an AI agent on the user's own computer, on a local model. Hand it work with the `cephable` MCP tools when:
+
+- the material is private or must stay on that computer (customer data, credentials, internal documents, production dumps). Ask Cephable for the conclusion you need instead of reading the files yourself;
+- the job is bulk reading, searching or summarising and you only need the result (logs, large files, many documents);
+- it needs the user's own apps or screen.
+
+Call `cephable_status` once to see what is allowed. Then call `cephable_delegate` with a complete instruction, the folder to work in, and the answer you want back. Set `playbook` when the work is one of: log-review, data-check, document-facts, secrets-audit, code-review, test-run, app-check. If it is still working, carry on and call `cephable_check` later. Do the work yourself when it is small, when you need exact file contents to edit code, or when Cephable refuses.

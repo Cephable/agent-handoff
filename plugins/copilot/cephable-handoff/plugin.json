@@ -1,0 +1,17 @@
+{
+  "name": "cephable-handoff",
+  "description": "Hand private or bulk work to the Cephable agent on this computer. It runs on a local model, so the files stay here and only the answer comes back.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cephable"
+  },
+  "homepage": "https://developers.cephable.com/docs/agent-handoff",
+  "repository": "https://github.com/Cephable/agent-handoff",
+  "keywords": [
+    "cephable",
+    "local-ai",
+    "privacy",
+    "delegation",
+    "mcp"
+  ]
+}
